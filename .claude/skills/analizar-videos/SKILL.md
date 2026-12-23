@@ -32,7 +32,7 @@ Escribe `authors/<autor>/<slug>.md`, con la forma de las notas que ya existen:
 Cada hallazgo de **Lo que nos sirve** va a un sitio, con la skill `issues`:
 
 - un comentario en la issue abierta que cubre su tema;
-- una hija nueva del mapa con `wayfinder:grilling` y `needs-triage`, para una decisión que la prueba no tiene;
+- una hija nueva del mapa con `wayfinder:grilling` y `needs-info`, para una decisión que la prueba no tiene;
 - ninguno, si repite lo que el mapa ya sabe.
 
 El comentario o la issue enlaza la nota del vídeo. La entrega al dueño nombra cada salida.
