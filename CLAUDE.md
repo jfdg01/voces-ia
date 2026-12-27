@@ -14,7 +14,7 @@ Las issues viven en las GitHub Issues de `jfdg01/voces-ia`, con el CLI `gh`. Ver
 
 ### Triage labels
 
-Las 5 labels por defecto, cada una con el nombre de su rol. Ver `docs/agents/triage-labels.md`.
+Cada rol de triage usa una label con su mismo nombre: `needs-info`, `ready-for-agent`, `ready-for-human` y `wontfix`. El rol `needs-triage` usa la label `needs-info`. Ver `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
